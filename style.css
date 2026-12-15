@@ -317,6 +317,22 @@ section {
     font-size: 17px;
 }
 
+.additional-skills h3 {
+    font-size: 22px;
+    color: #8b5cf6;
+    margin-bottom: 12px;
+}
+
+.additional-skills p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.additional-skills .tags {
+    margin-top: 10px;
+}
+
 /* PROJECTS */
 
 .project-grid {
